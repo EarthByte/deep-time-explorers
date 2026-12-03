@@ -36,3 +36,10 @@ _DUPLICATE_TO_DELETE/
 # (or should be) committed: the venv is a few hundred MB, dist/ is a ~90MB
 # rebuildable build artifact, and content/ is just a staging copy.
 jupyterlite_site/
+
+# Private working files: paper drafts, correspondence and the journal
+# submission package (the paper is published separately), local
+# plate-model cache
+Paper/
+collaborator_email_draft.md
+gplately_data/

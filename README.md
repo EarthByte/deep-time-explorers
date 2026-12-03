@@ -2,13 +2,13 @@
 
 <p align="center"><img src="logo.png" alt="Deep Time Explorers -- AuScope and GPlates, topped with a graduation cap" width="360"></p>
 
-A **Year 4 (~9–10 years old)** spin-off of the main [GPlately + pyGMT tutorial
+A **primary-school (K–6, ages 5–12)** spin-off of the main [GPlately + pyGMT tutorial
 suite](https://github.com/EarthByte/GPlately-pyGMT-tutorials), built around the same real EarthByte plate-reconstruction
 data — but with none of the install complexity. No pyGMT, no GPlately, no
 pygplates on the student's own machine: just `numpy`, `pandas`, `matplotlib`
 and `ipywidgets`.
 
-**Status: prototype, not yet classroom-tested.**
+**Status: prototype, not yet classroom-tested.** A stage-differentiated [teacher guide](TEACHER_GUIDE.md) gives every mission tasks from Early Stage 1 to Stage 3.
 
 ## Why this exists
 
@@ -31,12 +31,11 @@ no kernel that can get stuck.
 Six short, self-contained web pages — pick one and start dragging the
 slider, nothing to install or run:
 
-**[→ Open the missions](https://earthbyte.github.io/deep-time-explorers/missions/index.html)**
-*(live once GitHub Pages is switched on for this repo — see 'Running it' below).*
+**[→ Open the missions](https://earthbyte.github.io/deep-time-explorers/missions/index.html)** · **[Teacher guide](TEACHER_GUIDE.md)**
 
 | # | Mission | Big idea |
 |---|---|---|
-| 1 | Continents on the Move | A time slider redraws the continents — real paleo-elevation, real plate boundaries, and real plate-velocity arrows — from 300 Ma to today |
+| 1 | Continents on the Move | A time slider redraws the continents — real paleo-elevation, real plate boundaries (for ages up to 100 Ma), and real plate-velocity arrows — from 300 Ma to today |
 | 2 | The Jigsaw Continents | South America and Africa's coastlines fit together — Wegener's own evidence, plus a real mountain belt stitching them |
 | 3 | Where the Ground Shakes | 246 real earthquakes, switched on and off over today's real plate boundaries |
 | 4 | Follow the Duck through Deep Time | A simplified 'duck' journey shows how an ocean gateway opening changes the shortest sea route |
@@ -172,6 +171,8 @@ worth knowing:
 
 ## Curriculum links (NSW / Australian Curriculum v9)
 
+The missions link to the NSW Science and Technology K–6 and HSIE K–6 (2024) syllabuses from Early Stage 1 to Stage 3; the [teacher guide](TEACHER_GUIDE.md) sets out the tasks for each stage. Examples of the strongest links:
+
 - **NSW Science and Technology K–6, Stage 2, Earth and Space** — natural
   processes that change Earth's surface (currently framed around erosion;
   plate tectonics is the more dramatic companion story).
@@ -288,14 +289,23 @@ under their original source's own terms, not this repository's license.
 
 ## Attribution
 
-Developed by the EarthByte Group, University of Sydney, in the same spirit
+Developed by R. Dietmar Müller (EarthByte Group, The University of Sydney) and Alex Young, who also wrote the teacher guide, in the same spirit
 as the main [GPlately-pyGMT tutorial suite](https://github.com/EarthByte/GPlately-pyGMT-tutorials) — see that
 repository's own [CONTRIBUTORS.md](https://github.com/EarthByte/GPlately-pyGMT-tutorials/blob/main/CONTRIBUTORS.md).
 
 Paleo-elevation data: Scotese, C.R. & Wright, N. (2018). PALEOMAP PaleoDEM
 Elevation Models. Zenodo. https://doi.org/10.5281/zenodo.5460860
 
-Climate-sensitive lithology data: Boucot, A.J., Xu, C. & Scotese, C.R.
-(2013). *Phanerozoic Paleoclimate: An Atlas of Lithologic Indicators of
+Climate-sensitive lithology data: Boucot, A.J., Xu, C., Scotese, C.R. &
+Morley, R.J. (2013). *Phanerozoic Paleoclimate: An Atlas of Lithologic Indicators of
 Climate*. SEPM Concepts in Sedimentology and Paleontology No. 11.
 https://doi.org/10.2110/sepmcsp.11
+
+Plate velocities: Zahirovic, S., Eleish, A., Doss, S., Pall, J., Cannon, J.,
+Pistone, M., Tetley, M.G., Young, A. & Fox, P. (2022). Subduction and
+carbonate platform interactions. *Geoscience Data Journal* 9(2), 371–383.
+https://doi.org/10.1002/gdj3.146
+
+Earthquakes (magnitude 7.5 and above since 1970): U.S. Geological Survey
+(2017). Advanced National Seismic System (ANSS) Comprehensive Catalog.
+https://doi.org/10.5066/F7MS3QZH

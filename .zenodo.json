@@ -1,0 +1,14 @@
+{
+  "title": "Deep Time Explorers: zero-install interactive lessons for teaching plate tectonics to primary school students",
+  "upload_type": "software",
+  "description": "Six short Earth science lessons for primary school students (K–6), each built around one interactive map of published deep-time plate reconstructions, paleo-elevation, earthquake and climate-indicator data. The reconstructions are computed once with GPlately and cached as plain image and table files, so the lessons run as static web pages in any browser. Includes the six mission pages, the six Jupyter notebooks, the export script that builds the cached data, the cached data and a stage-differentiated teacher guide.",
+  "creators": [
+    {"name": "Müller, R. Dietmar", "affiliation": "EarthByte Group, School of Geosciences, The University of Sydney"},
+    {"name": "Young, Alex", "affiliation": "Austinmer Public School, NSW, Australia"}
+  ],
+  "license": "MIT",
+  "keywords": ["plate tectonics", "deep time", "primary school", "geoscience education", "GPlately", "JupyterLite"],
+  "related_identifiers": [
+    {"identifier": "https://earthbyte.github.io/deep-time-explorers/missions/index.html", "relation": "isSupplementedBy", "resource_type": "other"}
+  ]
+}
