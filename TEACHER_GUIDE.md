@@ -1,6 +1,6 @@
 # Deep Time Explorers: teacher guide
 
-Stage-differentiated “Try it yourself” tasks for the six missions, from Early Stage 1 to Stage 3 (NSW K–6), with notes on how to use each one. Written by Alex Young.
+Stage-differentiated “Try it yourself” tasks for the six missions, from Early Stage 1 to Stage 3 (NSW K–6), with notes on how to use each one. Written by Alexander Young.
 
 Open the missions at <https://earthbyte.github.io/deep-time-explorers/missions/index.html>.
 

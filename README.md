@@ -289,7 +289,7 @@ under their original source's own terms, not this repository's license.
 
 ## Attribution
 
-Developed by R. Dietmar Müller (EarthByte Group, The University of Sydney) and Alex Young, who also wrote the teacher guide, in the same spirit
+Developed by R. Dietmar Müller (EarthByte Group, The University of Sydney) and Alexander Young, who also wrote the teacher guide, in the same spirit
 as the main [GPlately-pyGMT tutorial suite](https://github.com/EarthByte/GPlately-pyGMT-tutorials) — see that
 repository's own [CONTRIBUTORS.md](https://github.com/EarthByte/GPlately-pyGMT-tutorials/blob/main/CONTRIBUTORS.md).
 
